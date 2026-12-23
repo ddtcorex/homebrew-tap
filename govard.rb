@@ -5,21 +5,21 @@
 class Govard < Formula
   desc "Govard local development orchestrator CLI"
   homepage "https://github.com/ddtcorex/govard"
-  version "1.85.0-beta.4"
+  version "1.85.0-beta.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ddtcorex/govard/releases/download/v1.85.0-beta.4/govard_1.85.0-beta.4_Darwin_amd64.tar.gz"
-      sha256 "93be2e47150305cd669cdb5b73a1e8c02920e7893645aa0274a6bffdfee22cce"
+      url "https://github.com/ddtcorex/govard/releases/download/v1.85.0-beta.5/govard_1.85.0-beta.5_Darwin_amd64.tar.gz"
+      sha256 "56031410be9c9cc3e665a9418304e7c933b2979eb9fa6b31d51b5a0cefaf9c6e"
 
       define_method(:install) do
         bin.install "govard"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ddtcorex/govard/releases/download/v1.85.0-beta.4/govard_1.85.0-beta.4_Darwin_arm64.tar.gz"
-      sha256 "181d13c7d12579ef85ee9c084f10cba387eacf88a8a65a2716bd1943335c7bda"
+      url "https://github.com/ddtcorex/govard/releases/download/v1.85.0-beta.5/govard_1.85.0-beta.5_Darwin_arm64.tar.gz"
+      sha256 "ff572e46fec09909799abcbdd03cc2a1eb72bf6960049332d79654323d88806c"
 
       define_method(:install) do
         bin.install "govard"
@@ -29,15 +29,15 @@ class Govard < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ddtcorex/govard/releases/download/v1.85.0-beta.4/govard_1.85.0-beta.4_Linux_amd64.tar.gz"
-      sha256 "0c14f21cf0ab695a0cbab829368ad4f6780718df9e3e77682a90f670df0d3f57"
+      url "https://github.com/ddtcorex/govard/releases/download/v1.85.0-beta.5/govard_1.85.0-beta.5_Linux_amd64.tar.gz"
+      sha256 "81098b10f39ef9eb24a30c5d5889c55cf03e7cd61bcd91d75f72c081c0739f03"
       define_method(:install) do
         bin.install "govard"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ddtcorex/govard/releases/download/v1.85.0-beta.4/govard_1.85.0-beta.4_Linux_arm64.tar.gz"
-      sha256 "6fee8dc4dcad2cf1b378dbadf20d0afbad6d7d40f1963cdf34d4660032f1c00d"
+      url "https://github.com/ddtcorex/govard/releases/download/v1.85.0-beta.5/govard_1.85.0-beta.5_Linux_arm64.tar.gz"
+      sha256 "3b599dbe738471e60e23d0f56e3211c541885a207a29d31fcd1aa081e27d0f25"
       define_method(:install) do
         bin.install "govard"
       end
